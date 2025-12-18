@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="App.css" />
+   <!-- <link rel="stylesheet" href="App1.js"> -->
+</head>
+
+<body>
+  <div class="container">
+    <h1>Weather Forecast</h1>
+
+    <input type="text" id="city-input" placeholder="Enter city name" />
+    <button id="get-weather-btn">Get Weather</button>
+
+    <div id="weather-info">
+      <h2>Current Weather</h2>
+      <p id="city-name"></p>
+      <p id="temperature"></p>
+      <p id="humidity"></p>
+      <p id="description"></p>
+    </div>
+
+    <div id="forecast-info">
+      <h2>5-Day Forecast</h2>
+      <ul id="forecast-list"></ul>
+    </div>
+  </div>
+
+  <script src="App.js"></script>
+</body>
+
+</html>
+
+<!-- https://home.openweathermap.org/users/sign_up -->
+
+<!-- Project Idea: Weather Forecast Web App
+Features:
+User can input a city name and fetch the weather data.
+
+Display the current weather with temperature, humidity, and description.
+
+Show a 5-day weather forecast with daily temperature highs and lows.
+
+Use an API to get the weather data (e.g., OpenWeatherMap API). -->
+
+<!-- ============================================================== -->
+
+<!-- Explanation of the Code:
+HTML: Provides the structure for input (city name), a button to fetch weather, and sections to display current weather and the 5-day forecast.
+
+CSS: Adds simple styling to the app, including layout and button hover effects.
+
+JavaScript:
+
+Event Listener: When the user clicks the "Get Weather" button, it triggers the getWeather() function.
+
+Fetching Weather Data: The function fetchWeatherData() makes two fetch requests:
+
+One to get the current weather data (e.g., temperature, humidity, description).
+
+Another to get the 5-day weather forecast.
+
+Displaying Data: The current weather and forecast are displayed dynamically in the respective sections.
+
+Error Handling: If the city is not found or there’s an error fetching data, it will show an alert. -->
+
+<!-- ============================================================================= -->
+
+<!-- Explanation of URL parts: https://api.openweathermap.org → This is the base URL
+of the OpenWeather API. /data/2.5/weather → This tells the API to fetch current
+weather data. ?q=${city} → q is the query parameter where you enter the city
+name (e.g., q=London). &appid=${apiKey} → appid is your API key, which you must
+get by signing up on openweathermap.org. &units=metric → This sets the unit for
+temperature (e.g., Celsius). You can also use: imperial → Fahrenheit standard →
+Kelvin (default) -->
